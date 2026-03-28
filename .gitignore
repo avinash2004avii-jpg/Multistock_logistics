@@ -1,0 +1,16 @@
+*.pyc
+__pycache__/
+.env
+staticfiles/
+media/
+*.log
+render_backup.json
+*.dump
+.venv/
+venv/
+node_modules/
+.next/
+out/
+frontend-vercel/node_modules/
+frontend-vercel/.next/
+frontend-vercel/out/
