@@ -425,17 +425,17 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 ## 👨💻 Author
 
-**Ashish Cherian**
-- USN: `4KM22CS018`
+**Avinash**
+- USN: `4KM22CS020`
 - Branch: B.E. Computer Science & Engineering
 - Year: Final Year, 2025–26
-- GitHub: [@AshishCherian15](https://github.com/AshishCherian15)
+- GitHub: [@avinash2004avii](https://github.com/avinash2004avii)
 
 ---
 
 ## 🆘 Support
 
-- **Issues:** [GitHub Issues](https://github.com/AshishCherian15/Multi-Stock-Logistics-Platform/issues)
+- **Issues:** [GitHub Issues](https://github.com/avinash2004avii/Multi-Stock-Logistics-Platform/issues)
 - **Email:** admin@multistock.com
 - **Documentation:** [CREDENTIALS.md](CREDENTIALS.md)
 
